@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Biometric Authentication Scanner</string>
+    <string name="authentication">Authentication</string>
+    <string name="secret_page">Secret Page</string>
+    <string name="btn_authenticate">Authenticate</string>
+
+</resources>
